@@ -1,16 +1,61 @@
-## Hi there 👋
+# Hi 👋 I'm Nishant Padhi
 
-<!--
-**NishantPadhi/NishantPadhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Frontend Engineer with experience building scalable, high-performance web applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 What I Do
+- Build **performant, accessible** user interfaces
+- Design **scalable frontend architectures**
+- Write **clean, predictable JavaScript & TypeScript**
+- Optimize React apps for **real-world performance**
+
+---
+
+## 🛠 Tech Stack
+**Frontend**
+- JavaScript (ES6+), TypeScript
+- React, Hooks, Context
+- HTML5, CSS3, Tailwind CSS
+
+**Engineering**
+- Frontend Performance Optimization
+- Accessibility (WCAG, ARIA)
+- State Management & Component Architecture
+
+**Tools**
+- Git, GitHub
+- Vite / Webpack
+- Jest, React Testing Library
+
+---
+
+## 🚀 Current Focus
+- Meta Frontend Interview Preparation
+- Advanced React Patterns & Performance
+- JavaScript Internals & DSA for Frontend Engineers
+
+---
+
+## 📌 Featured Repositories
+- 🔹 **react-performance-playbook** – React profiling & optimization patterns
+- 🔹 **frontend-architecture-patterns** – Scalable UI design patterns
+- 🔹 **javascript-internals-for-frontend** – Closures, event loop, prototypes
+- 🔹 **meta-frontend-dsa** – FE-oriented DSA in JavaScript
+- 🔹 **react-machine-coding** – UI components built under constraints
+
+---
+
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NishantPadhi&show_icons=true&hide_title=true)
+
+---
+
+## 🌐 Connect With Me
+- 💼 LinkedIn: [https://www.linkedin.com/in/YOUR-LINK](https://www.linkedin.com/in/nishant-padhi/)
+- 🌍 Portfolio: https://YOUR-PORTFOLIO.com
+- ✉️ Email: nishantpadhi2015@gmail.com
+
+---
+
+> *“Strong fundamentals + clean abstractions scale better than clever hacks.”*
