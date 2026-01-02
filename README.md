@@ -47,7 +47,8 @@ Senior Frontend Engineer with experience building scalable, high-performance web
 ---
 
 ## 📊 GitHub Stats
-![Nishant's GitHub stats](https://github-readme-stats.vercel.app/api?username=NishantPadhi&show_icons=true&theme=default&hide_title=true&count_private=true&hide_rank=true)
+![Nishant's Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=NishantPadhi&theme=minimal)
+
 
 
 ---
