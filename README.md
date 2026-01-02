@@ -57,6 +57,7 @@ Senior Frontend Engineer with experience building scalable, high-performance web
 - 💼 LinkedIn: [https://www.linkedin.com/in/YOUR-LINK](https://www.linkedin.com/in/nishant-padhi/)
 - 🌍 Portfolio: https://YOUR-PORTFOLIO.com
 - ✉️ Email: nishantpadhi2015@gmail.com
+- ✍️ Medium: https://medium.com/@nishantpadhi2015
 
 ---
 
